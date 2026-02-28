@@ -1,0 +1,8 @@
+// nodemodules untrack command 
+node_modules
+
+//Automitic bug  tests 
+tests
+
+//env file untrack command
+.env
