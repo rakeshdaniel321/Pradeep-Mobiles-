@@ -1,6 +1,4 @@
-import mongoose from 'mongoose';
-import dotenv from 'dotenv';
-dotenv.config();
+import mongoose from 'mongoose'
 
 const connectDb = async ()=>{
     try {
@@ -11,7 +9,7 @@ const connectDb = async ()=>{
 
     }
     catch (error) {
-        console.log('Error connecting to MongoDB:', error.meassage);
+        console.log('Error connecting to MongoDB:', error.message);
     }
 };
 
